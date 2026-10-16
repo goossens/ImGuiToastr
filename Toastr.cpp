@@ -334,7 +334,7 @@ void Toastr::Notification::renderIcon(Context ctx) {
 
 		drawList->AddCircleFilled(center, radius, ImGui::GetColorU32(getIconBackgroundColor(ctx), alpha));
 		auto color = ImGui::GetColorU32(ctx.palette.get(Color::iconColor), alpha);
-		auto width = ctx.highDpiScale * 2.0f;
+		auto width = ctx.highDpiScale * 1.6f;
 
 		switch (type) {
 			case NotificationType::success: {
@@ -349,10 +349,10 @@ void Toastr::Notification::renderIcon(Context ctx) {
 
 			case NotificationType::warning: {
 				const auto left = center.x - 0.25f * width;
-				auto triangleTop = ImVec2(center.x, center.y - 0.6f * radius);
+				auto triangleTop = ImVec2(center.x, center.y - 0.7f * radius);
 				auto triangleLeft = ImVec2(center.x - 0.55f * radius, center.y + 0.5f * radius);
 				auto triangleRight = ImVec2(center.x + 0.55f * radius, center.y + 0.5f * radius);
-				auto startLine = ImVec2(left, center.y - 0.25f * radius);
+				auto startLine = ImVec2(left, center.y - 0.2f * radius);
 				auto endLine = ImVec2(left, center.y + 0.1f * radius);
 				auto startDot = ImVec2(left, center.y + 0.3f * radius);
 				auto endDot = startDot - ImVec2(0.0f, width);
