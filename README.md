@@ -83,7 +83,7 @@ are available. If you find any problems or want to make a suggestion for improve
 
 ImGuiToastr was written from scratch by [Johan A. Goossens](https://github.com/goossens)
 and if you end up using (parts of) this repository, a shoutout or Github star would be appreciated.
-Other notification systems exist on Git but many of them have not been maintained for a bit.
+Other notification systems for Dear ImGui exist on GitHub but many of them have not been maintained for a bit.
 
 A big thank you to [Omar Cornut](https://github.com/ocornut/imgui) for creating Dear ImGui
 in the first place. Without you, this notification system would not exist.
