@@ -43,7 +43,7 @@ public:
 	// constructor
 	Toastr();
 
-	// add a notifications (by type)
+	// add a notifications (by type) and return an ID
 	inline size_t Success(const std::string_view& message, float displayTime=4.0f) {
 		auto& notification = notifications.emplace_back(ctx, NotificationType::success, message, displayTime);
 		return notification.id;
@@ -93,7 +93,7 @@ public:
 	inline void SetGhostDuration(float duration) { ctx.ghostDuration = duration; }
 	inline float GetGhostDuration() const { return ctx.ghostDuration; }
 
-	// delete specified notification (does nothing if specified ID is already gone)
+	// delete specified notification (does nothing if specified ID is already gone or never existed)
 	void Delete(size_t id);
 
 	// delete all notifications

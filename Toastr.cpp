@@ -158,8 +158,8 @@ void Toastr::Notification::update(const Context& ctx) {
 
 void Toastr::Notification::render(const Context& ctx, float& offset) {
 	if (phase == Notification::Phase::ghost) {
-		// ghost windows don't have visible components; they just shrink
-		// we just calculate the stack offset for the next notification
+		// ghost notifications don't have visible components; they just shrink
+		// we only need to calculate the stack offset for the next notification
 		offset += ctx.stackDirection * (ghostHeight + ImGui::GetStyle().ItemSpacing.y);
 
 	} else {
@@ -227,11 +227,11 @@ void Toastr::Notification::render(const Context& ctx, float& offset) {
 			renderProgressBar(ctx);
 		}
 
-		// determine height of this window and stack offset for next notification
+		// determine height of this notification and stack offset for next notification
 		height = ImGui::GetWindowHeight();
 		offset += ctx.stackDirection * (height + ctx.itemSpacing.y);
 
-		// end the window
+		// end the notification window
 		ImGui::End();
 		ImGui::PopStyleColor();
 		ImGui::PopStyleVar(3);
